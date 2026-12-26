@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div id="calculator" class="calculator">
+        <div id="display" class="calculator__display" aria-live="polite">0</div>
+        <div class="calculator__keys">
+            <button id="clear" class="btn btn--action" data-action="clear" aria-label="Clear">C</button>
+            <button id="delete" class="btn btn--action" data-action="delete" aria-label="Delete">←</button>
+            <button id="divide" class="btn btn--operator" data-type="operator" data-operator="/" aria-label="Divide">/</button>
+            <button id="multiply" class="btn btn--operator" data-type="operator" data-operator="*" aria-label="Multiply">*</button>
+
+            <button id="seven" class="btn btn--number" data-type="number" aria-label="7">7</button>
+            <button id="eight" class="btn btn--number" data-type="number" aria-label="8">8</button>
+            <button id="nine" class="btn btn--number" data-type="number" aria-label="9">9</button>
+            <button id="subtract" class="btn btn--operator" data-type="operator" data-operator="-" aria-label="Subtract">-</button>
+
+            <button id="four" class="btn btn--number" data-type="number" aria-label="4">4</button>
+            <button id="five" class="btn btn--number" data-type="number" aria-label="5">5</button>
+            <button id="six" class="btn btn--number" data-type="number" aria-label="6">6</button>
+            <button id="add" class="btn btn--operator" data-type="operator" data-operator="+" aria-label="Add">+</button>
+
+            <button id="one" class="btn btn--number" data-type="number" aria-label="1">1</button>
+            <button id="two" class="btn btn--number" data-type="number" aria-label="2">2</button>
+            <button id="three" class="btn btn--number" data-type="number" aria-label="3">3</button>
+            <button id="equals" class="btn btn--equals" data-type="equals" aria-label="Equals">=</button>
+
+            <button id="zero" class="btn btn--number btn--zero" data-type="number" aria-label="0">0</button>
+            <button id="decimal" class="btn btn--number" data-type="number" aria-label="Decimal point">.</button>
+        </div>
+    </div>
+</body>
+</html>
